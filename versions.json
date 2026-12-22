@@ -6812,6 +6812,22 @@
       "subdirectory": "security/dirtywrap",
       "by": "https://github.com/larsewi",
       "repo": "https://github.com/cfengine/modules"
+    },
+    "0.1.1": {
+      "commit": "c64094100ad0f385d44dfee55adcdd4c308ac564",
+      "timestamp": 1797949714062,
+      "archive_url": "modules/dirtywrap/c64094100ad0f385d44dfee55adcdd4c308ac564.tar.gz",
+      "archive_sha256": "a9e7b320f92aa14b67051e76034d75df5854cdddf305babdad938e168e91d95f",
+      "readme_url": "modules/dirtywrap/c64094100ad0f385d44dfee55adcdd4c308ac564.md",
+      "readme_sha256": "1051a4bbf3714d899edf7a588b26d8331c8395aa7aa255cb5c0c8fd4bc09ae77",
+      "steps": [
+        "copy dirtywrap.cf services/cfbs/modules/dirtywrap/dirtywrap.cf",
+        "policy_files services/cfbs/modules/dirtywrap/dirtywrap.cf",
+        "bundles dirtywrap:main"
+      ],
+      "subdirectory": "security/dirtywrap",
+      "by": "https://github.com/larsewi",
+      "repo": "https://github.com/cfengine/modules"
     }
   }
 }
