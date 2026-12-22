@@ -536,6 +536,20 @@
         }
       ]
     },
+    "dirtywrap": {
+      "description": "Detect and optionally mitigate CVE-2026-145930 (Dirty Wrap) in the Linux kernel.",
+      "tags": ["supported", "security", "inventory", "detection", "mitigation"],
+      "repo": "https://github.com/cfengine/modules",
+      "by": "https://github.com/larsewi",
+      "version": "0.1.0",
+      "commit": "5bb62a15ac2d085412aa6dff85c5e68809cf6fa7",
+      "subdirectory": "security/dirtywrap",
+      "steps": [
+        "copy dirtywrap.cf services/cfbs/modules/dirtywrap/dirtywrap.cf",
+        "policy_files services/cfbs/modules/dirtywrap/dirtywrap.cf",
+        "bundles dirtywrap:main"
+      ]
+    },
     "disable-prelinking": {
       "description": "Disables prelinking.",
       "tags": ["supported", "security"],
