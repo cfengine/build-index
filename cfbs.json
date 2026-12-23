@@ -256,11 +256,11 @@
     "compliance-report-imports": {
       "description": "Used by other modules to import compliance reports to Mission Portal.",
       "tags": ["cfengine-enterprise", "experimental"],
-      "repo": "https://github.com/nickanderson/cfengine-security-hardening",
+      "repo": "https://github.com/cfengine/modules",
       "by": "https://github.com/nickanderson",
-      "version": "0.0.11",
-      "commit": "9bd8f0d837905b4ae4104d78af26f274d1a45b5e",
-      "subdirectory": "compliance-report-imports",
+      "version": "0.0.12",
+      "commit": "5d5dfc1447a20529195bad2c9533b3ee0f0af0f7",
+      "subdirectory": "reporting/compliance-report-imports",
       "steps": [
         "copy ./compliance-report-imports.cf services/cfbs/modules/compliance-report-imports/compliance-report-imports.cf",
         "policy_files services/cfbs/modules/compliance-report-imports/compliance-report-imports.cf",
@@ -296,11 +296,11 @@
     "compliance-report-os-is-vendor-supported": {
       "description": "Compliance report definition for checking if the current OS version is supported by the vendor.",
       "tags": ["compliance-report", "cfengine-enterprise", "experimental"],
-      "repo": "https://github.com/nickanderson/cfengine-security-hardening",
+      "repo": "https://github.com/cfengine/modules",
       "by": "https://github.com/nickanderson",
-      "version": "0.0.6",
-      "commit": "0344b3ba1d9599d01a19f1b673c82980822ac477",
-      "subdirectory": "compliance-report-os-is-vendor-supported",
+      "version": "0.0.7",
+      "commit": "5d5dfc1447a20529195bad2c9533b3ee0f0af0f7",
+      "subdirectory": "reporting/compliance-report-os-is-vendor-supported",
       "dependencies": ["compliance-report-imports"],
       "steps": [
         "copy ./os-is-vendor-supported.json .no-distrib/compliance-report-definitions/os-is-vendor-supported.json"
