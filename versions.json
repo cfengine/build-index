@@ -3594,6 +3594,22 @@
       "subdirectory": "compliance-report-imports",
       "by": "https://github.com/nickanderson",
       "repo": "https://github.com/nickanderson/cfengine-security-hardening"
+    },
+    "0.0.12": {
+      "commit": "5d5dfc1447a20529195bad2c9533b3ee0f0af0f7",
+      "timestamp": 1798039929020,
+      "archive_url": "modules/compliance-report-imports/5d5dfc1447a20529195bad2c9533b3ee0f0af0f7.tar.gz",
+      "archive_sha256": "e849c4c2c845f4acc5f60b6ace0ed1ef508bd754455f6ebf954a7e10f7c53916",
+      "readme_url": "modules/compliance-report-imports/5d5dfc1447a20529195bad2c9533b3ee0f0af0f7.org",
+      "readme_sha256": "3e277dc326afce9879faaff7947d3e81b98ec457d62f0af914c59fca39787038",
+      "steps": [
+        "copy ./compliance-report-imports.cf services/cfbs/modules/compliance-report-imports/compliance-report-imports.cf",
+        "policy_files services/cfbs/modules/compliance-report-imports/compliance-report-imports.cf",
+        "bundles default:compliance_report_imports"
+      ],
+      "subdirectory": "reporting/compliance-report-imports",
+      "by": "https://github.com/nickanderson",
+      "repo": "https://github.com/cfengine/modules"
     }
   },
   "compliance-report-os-is-vendor-supported": {
@@ -3695,6 +3711,23 @@
       "subdirectory": "compliance-report-os-is-vendor-supported",
       "by": "https://github.com/nickanderson",
       "repo": "https://github.com/nickanderson/cfengine-security-hardening",
+      "dependencies": [
+        "compliance-report-imports"
+      ]
+    },
+    "0.0.7": {
+      "commit": "5d5dfc1447a20529195bad2c9533b3ee0f0af0f7",
+      "timestamp": 1798039929623,
+      "archive_url": "modules/compliance-report-os-is-vendor-supported/5d5dfc1447a20529195bad2c9533b3ee0f0af0f7.tar.gz",
+      "archive_sha256": "95b5b48c09b84b4a9be5433ef0562e3b8d85192244ea235b306d64a376d8778e",
+      "readme_url": "modules/compliance-report-os-is-vendor-supported/5d5dfc1447a20529195bad2c9533b3ee0f0af0f7.org",
+      "readme_sha256": "63fb4f4741fd3798cbd35deed72f9c5a49e42cbf9330e8c7c4d423e32f954adf",
+      "steps": [
+        "copy ./os-is-vendor-supported.json .no-distrib/compliance-report-definitions/os-is-vendor-supported.json"
+      ],
+      "subdirectory": "reporting/compliance-report-os-is-vendor-supported",
+      "by": "https://github.com/nickanderson",
+      "repo": "https://github.com/cfengine/modules",
       "dependencies": [
         "compliance-report-imports"
       ]
